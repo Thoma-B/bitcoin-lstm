@@ -1,0 +1,59 @@
+# Environnements virtuels Python
+venv/
+.venv/
+env/
+.env/
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Modèles sauvegardés (volumineux, à ne pas versionner sauf cas particulier)
+models/*.h5
+models/*.keras
+models/*.pkl
+!models/.gitkeep
+
+# Données téléchargées et fichiers intermédiaires
+data/
+*.csv
+*.parquet
+*.feather
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs TensorFlow / Keras
+logs/
+tensorboard_logs/
+
+# Fichiers d'environnement sensibles
+.env
+*.env
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Fichiers de couverture de tests
+.coverage
+htmlcov/
+.pytest_cache/
